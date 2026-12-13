@@ -30,6 +30,14 @@ called. Until then the app's stake screens work only against a local chain.
 
 No one has audited the code, and nothing has yet been called on a public network.
 
+## Screens
+
+Taken on a phone against a local test chain.
+
+| Lesson | Stake | Running sprint | Recorded on chain |
+|---|---|---|---|
+| <img src="docs/screens/lesson.jpg" width="200" alt="A lesson"> | <img src="docs/screens/stake-form.jpg" width="200" alt="Staking"> | <img src="docs/screens/stake-active.jpg" width="200" alt="A running sprint"> | <img src="docs/screens/lesson-recorded.jpg" width="200" alt="Lesson recorded"> |
+
 ## How a sprint works
 
 | | 30 days | 10-minute demo |
