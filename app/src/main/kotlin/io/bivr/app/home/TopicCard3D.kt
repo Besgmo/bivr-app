@@ -49,6 +49,8 @@ import io.bivr.core.ui.tokens.Radius
 import io.bivr.core.ui.tokens.SmoothCornerShape
 import io.bivr.core.ui.tokens.shaders.StickerOutlineTransformation
 
+private val TitleLineHeight = 29.sp
+
 /**
  * Feature Organism: 3D carousel topic card shared between [NewHomeScreen] and
  * Onboarding [io.bivr.app.onboarding.TopicStep].
@@ -103,24 +105,20 @@ fun TopicCard3D(
             Spacer(modifier = Modifier.height(24.dp))
         }
 
-        Text(
-            text = topic.title,
-            color = Color.Black,
-            fontSize = 24.sp,
-            fontWeight = FontWeight.Bold,
-            textAlign = TextAlign.Center,
-            modifier = Modifier.alpha(contentAlpha),
-        )
-
-        if (!topic.description.isNullOrBlank()) {
-            Spacer(modifier = Modifier.height(8.dp))
+        // Every card shows the name only, in a box two lines tall, so a long name
+        // does not make its card higher than the others. Descriptions are not shown yet.
+        Box(
+            modifier = Modifier.height(with(LocalDensity.current) { (TitleLineHeight * 2).toDp() }),
+            contentAlignment = Alignment.Center,
+        ) {
             Text(
-                text = topic.description,
-                color = Color.Black.copy(alpha = 0.7f),
-                fontSize = 14.sp,
-                fontWeight = FontWeight.Medium,
+                text = topic.title,
+                color = Color.Black,
+                fontSize = 24.sp,
+                lineHeight = TitleLineHeight,
+                fontWeight = FontWeight.Bold,
                 textAlign = TextAlign.Center,
-                maxLines = if (fitHeight) 4 else Int.MAX_VALUE,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.alpha(contentAlpha),
             )
