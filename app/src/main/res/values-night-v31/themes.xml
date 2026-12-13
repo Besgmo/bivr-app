@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Android 12+ DARK theme. Needed because the UI-mode (night) qualifier
+         outranks the version (v31) qualifier: without this, a dark-mode device
+         on API 31+ falls back to values-night/ and loses the branded splash
+         attributes declared in values-v31/. Mirror them here so the branded
+         splash (green background + updated logo) shows in every theme.
+         System-bar settings follow values-night (dark app → light bar icons). -->
+    <style name="Theme.Bivr" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+
+        <item name="android:windowBackground">@drawable/splash_gradient</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_logo</item>
+    </style>
+</resources>

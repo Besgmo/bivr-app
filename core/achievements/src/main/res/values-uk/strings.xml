@@ -1,0 +1,53 @@
+<resources>
+    <!-- ── Achievements: vocabulary milestones ───────────────────────────── -->
+    <string name="ach_words_10_title">Перші слова</string>
+    <string name="ach_words_10_desc">Вивчи 10 слів</string>
+    <string name="ach_words_50_title">Словниковий запас</string>
+    <string name="ach_words_50_desc">Вивчи 50 слів</string>
+    <string name="ach_words_150_title">Ерудит</string>
+    <string name="ach_words_150_desc">Вивчи 150 слів</string>
+    <string name="ach_words_500_title">Поліглот</string>
+    <string name="ach_words_500_desc">Вивчи 500 слів</string>
+
+    <!-- ── Achievements: CEFR levels ─────────────────────────────────────── -->
+    <string name="ach_level_a1_title">Рівень A1</string>
+    <string name="ach_level_a1_desc">Досягни рівня A1</string>
+    <string name="ach_level_a2_title">Рівень A2</string>
+    <string name="ach_level_a2_desc">Досягни рівня A2</string>
+    <string name="ach_level_b1_title">Рівень B1</string>
+    <string name="ach_level_b1_desc">Досягни рівня B1</string>
+    <string name="ach_level_b2_title">Рівень B2</string>
+    <string name="ach_level_b2_desc">Досягни рівня B2</string>
+    <string name="ach_level_c1_title">Рівень C1</string>
+    <string name="ach_level_c1_desc">Досягни рівня C1</string>
+    <string name="ach_level_c2_title">Рівень C2</string>
+    <string name="ach_level_c2_desc">Досягни рівня C2</string>
+
+    <!-- ── Achievements: topic completion ────────────────────────────────── -->
+    <string name="ach_topic_animals_title">Зоолог</string>
+    <string name="ach_topic_animals_desc">Вивчи всі слова теми «animals»</string>
+
+    <!-- ── Achievements: day streaks ─────────────────────────────────────── -->
+    <string name="ach_streak_3_title">Розігрів</string>
+    <string name="ach_streak_3_desc">Грай 3 дні поспіль</string>
+    <string name="ach_streak_7_title">Тиждень вогню</string>
+    <string name="ach_streak_7_desc">Грай 7 днів поспіль</string>
+    <string name="ach_streak_30_title">Місяць вогню</string>
+    <string name="ach_streak_30_desc">Грай 30 днів поспіль</string>
+
+    <!-- ── Achievements: vocabulary (icon unlock) ────────────────────────── -->
+    <string name="ach_words_1000_title">Майстер слова</string>
+    <string name="ach_words_1000_desc">Вивчи 1000 слів</string>
+
+    <!-- ── Achievements: community ───────────────────────────────────────── -->
+    <string name="ach_beta_title">Дякуємо за бетатест</string>
+    <string name="ach_beta_desc">Дякуємо, що ти з нами від початку</string>
+
+    <!-- ── Launcher icon names ───────────────────────────────────────────── -->
+    <string name="icon_default_name">Класична</string>
+    <string name="icon_bronze_name">Бронзовий бобер</string>
+    <string name="icon_silver_name">Срібний бобер</string>
+    <string name="icon_gold_name">Золотий бобер</string>
+    <string name="icon_scholar_name">Бобер-науковець</string>
+    <string name="icon_streak_name">Вогняний бобер</string>
+</resources>

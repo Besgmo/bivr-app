@@ -1,0 +1,47 @@
+<resources>
+    <!-- DRAFT machine translation — review before shipping. -->
+    <string name="ach_words_10_title">Primeras palabras</string>
+    <string name="ach_words_10_desc">Aprende 10 palabras</string>
+    <string name="ach_words_50_title">Vocabulario</string>
+    <string name="ach_words_50_desc">Aprende 50 palabras</string>
+    <string name="ach_words_150_title">Erudito</string>
+    <string name="ach_words_150_desc">Aprende 150 palabras</string>
+    <string name="ach_words_500_title">Políglota</string>
+    <string name="ach_words_500_desc">Aprende 500 palabras</string>
+
+    <string name="ach_level_a1_title">Nivel A1</string>
+    <string name="ach_level_a1_desc">Alcanza el nivel A1</string>
+    <string name="ach_level_a2_title">Nivel A2</string>
+    <string name="ach_level_a2_desc">Alcanza el nivel A2</string>
+    <string name="ach_level_b1_title">Nivel B1</string>
+    <string name="ach_level_b1_desc">Alcanza el nivel B1</string>
+    <string name="ach_level_b2_title">Nivel B2</string>
+    <string name="ach_level_b2_desc">Alcanza el nivel B2</string>
+    <string name="ach_level_c1_title">Nivel C1</string>
+    <string name="ach_level_c1_desc">Alcanza el nivel C1</string>
+    <string name="ach_level_c2_title">Nivel C2</string>
+    <string name="ach_level_c2_desc">Alcanza el nivel C2</string>
+
+    <string name="ach_topic_animals_title">Zoólogo</string>
+    <string name="ach_topic_animals_desc">Aprende todas las palabras del tema «animals»</string>
+
+    <string name="ach_streak_3_title">Calentamiento</string>
+    <string name="ach_streak_3_desc">Juega 3 días seguidos</string>
+    <string name="ach_streak_7_title">Semana de fuego</string>
+    <string name="ach_streak_7_desc">Juega 7 días seguidos</string>
+    <string name="ach_streak_30_title">Mes de fuego</string>
+    <string name="ach_streak_30_desc">Juega 30 días seguidos</string>
+
+    <string name="ach_words_1000_title">Maestro de palabras</string>
+    <string name="ach_words_1000_desc">Aprende 1000 palabras</string>
+
+    <string name="ach_beta_title">Gracias por la beta</string>
+    <string name="ach_beta_desc">Gracias por estar con nosotros desde el principio</string>
+
+    <string name="icon_default_name">Clásico</string>
+    <string name="icon_bronze_name">Castor de bronce</string>
+    <string name="icon_silver_name">Castor de plata</string>
+    <string name="icon_gold_name">Castor de oro</string>
+    <string name="icon_scholar_name">Castor erudito</string>
+    <string name="icon_streak_name">Castor de fuego</string>
+</resources>

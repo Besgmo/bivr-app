@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Splash background gradient: bottom-left #62FA9D → top-right #9CE629.
+     Used as windowBackground so the Android 12+ splash shows a gradient
+     (windowSplashScreenBackground only supports a single color). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:type="linear"
+        android:angle="45"
+        android:startColor="#FF62FA9D"
+        android:endColor="#FF9CE629" />
+</shape>

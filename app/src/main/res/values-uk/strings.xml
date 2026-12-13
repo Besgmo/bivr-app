@@ -1,0 +1,371 @@
+<resources>
+
+    <!-- ── Home ──────────────────────────────────────────────────────────── -->
+    <string name="home_add_to_task">Додай до завдання</string>
+    <string name="home_quick_topics">Швидкі теми</string>
+    <string name="home_challenge_today">Сьогодні</string>
+    <string name="home_today_task">Завдання сьогодні</string>
+    <string name="home_completed_percent">Завершено %1$d%%</string>
+    <string name="home_settings_cd">Налаштування</string>
+    <string name="home_replay_cd">Повторити вивчені слова</string>
+    <string name="home_replay_label">Повторити вивчені слова</string>
+    <string name="home_play_completed">Виконано</string>
+
+    <!-- Bilingual greeting: English headline (the language being learned) +
+         native subtitle. The "native" line is translated per content language. -->
+    <string name="greeting_morning_en">Good morning!</string>
+    <string name="greeting_morning_native">Доброго ранку!</string>
+    <string name="greeting_afternoon_en">Good afternoon!</string>
+    <string name="greeting_afternoon_native">Добрий день!</string>
+    <string name="greeting_evening_en">Good evening!</string>
+    <string name="greeting_evening_native">Добрий вечір!</string>
+    <string name="greeting_night_en">Good night!</string>
+    <string name="greeting_night_native">Доброї ночі!</string>
+
+    <plurals name="minutes">
+        <item quantity="one">%1$d хв</item>
+        <item quantity="few">%1$d хв</item>
+        <item quantity="many">%1$d хв</item>
+        <item quantity="other">%1$d хв</item>
+    </plurals>
+
+    <!-- Topic-card word-count chip, e.g. "+12 слів". -->
+    <plurals name="topic_words">
+        <item quantity="one">+%1$d слово</item>
+        <item quantity="few">+%1$d слова</item>
+        <item quantity="many">+%1$d слів</item>
+        <item quantity="other">+%1$d слова</item>
+    </plurals>
+
+    <!-- ── Onboarding ────────────────────────────────────────────────────── -->
+    <!-- Step subtitle shows progress, e.g. "Крок 1/3". -->
+    <string name="onboarding_step">Крок %1$d/%2$d</string>
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_continue">Продовжити</string>
+
+    <!-- Splash / intro -->
+    <string name="onboarding_splash_title">Час відкривати нові слова</string>
+    <string name="onboarding_intro_subtitle">Вчися у власному темпі. Ми лише зручний інструмент для поповнення твого словника.</string>
+
+    <!-- Language step -->
+    <string name="onboarding_language_title">Вибери мову, щоб вчити слова</string>
+    <string name="onboarding_language_subtitle">Обери мову і почни розширювати свій словниковий запас вже зараз.</string>
+    <string name="onboarding_lang_english">Англійська</string>
+    <string name="onboarding_lang_spanish">Іспанська</string>
+    <string name="onboarding_lang_polish">Польська</string>
+    <string name="onboarding_lang_german">Німецька</string>
+    <string name="onboarding_lang_french">Французька</string>
+    <string name="onboarding_lang_ukrainian">Українська</string>
+
+    <!-- Topic step -->
+    <string name="onboarding_topic_title">Обери кілька категорій</string>
+    <string name="onboarding_topic_subtitle">А ми згенеруємо слова та речення під твої інтереси</string>
+
+    <!-- Goals step -->
+    <string name="onboarding_goals_title">Визнач свій темп вивчення слів</string>
+    <string name="onboarding_goals_subtitle">Обери щоденну норму, а ми підлаштуємо обсяг завдань під твій ритм.</string>
+    <string name="onboarding_goals_level">Рівень</string>
+    <string name="onboarding_goals_words_per_day">Слів на день</string>
+    <string name="onboarding_words_per_month">Слів за місяць</string>
+    <string name="onboarding_words_fact_5">Достатньо для базових привітань і простих фраз.</string>
+    <string name="onboarding_words_fact_10">Вистачає на короткі щоденні діалоги.</string>
+    <string name="onboarding_words_fact_15" formatted="false">Покривають близько 60% повсякденних розмов.</string>
+    <string name="onboarding_words_fact_20">Покривають більшість побутових тем.</string>
+    <string name="onboarding_words_fact_25">Швидкий шлях до вільного спілкування.</string>
+    <string name="onboarding_goals_difficulty">Складність</string>
+    <string name="onboarding_diff_beginner">Новачок</string>
+    <string name="onboarding_diff_medium">Середній</string>
+    <string name="onboarding_diff_advanced">Вище рівня</string>
+    <string name="onboarding_goals_finish">Почати навчання</string>
+
+    <!-- ── Mini-game ─────────────────────────────────────────────────────── -->
+    <string name="game_step">Крок %1$d</string>
+    <string name="game_action_learn">Learn</string>
+    <string name="game_back">Назад</string>
+    <string name="game_praise">Молодець, так тримати!</string>
+
+    <plurals name="points">
+        <item quantity="one">%1$d бал</item>
+        <item quantity="few">%1$d бали</item>
+        <item quantity="many">%1$d балів</item>
+        <item quantity="other">%1$d бала</item>
+    </plurals>
+
+    <string name="session_complete_title">Сесію завершено! 🎉</string>
+    <string name="session_complete_body">Вивчено стікерів: %1$d</string>
+    <string name="session_empty_title">Нових слів поки немає</string>
+    <string name="session_empty_body">Ти вивчив усі доступні слова. Нові з\'являться, коли додамо більше карток у каталог.</string>
+    <string name="nav_home">На головну</string>
+    <string name="session_play_more">Зіграти ще одну тему</string>
+
+    <string name="game_empty_title">Поки нічого немає.</string>
+    <string name="game_empty_body">Перевір з\'єднання - нова картка прилетить автоматично.</string>
+    <string name="game_load_failed_title">Не вдалося завантажити</string>
+    <string name="game_load_failed_body">Перевір з\'єднання та спробуй ще раз.</string>
+    <string name="game_retry">Спробувати ще</string>
+
+    <!-- ── Achievements ──────────────────────────────────────────────────── -->
+    <string name="achievements_title">Досягнення</string>
+    <string name="achievements_subtitle">Твій прогрес</string>
+    <string name="achievements_close_cd">Закрити</string>
+    <string name="achievements_share_cd">Поділитися</string>
+    <string name="achievements_icons_title">Іконки застосунку</string>
+    <string name="achievements_icon_active">Активна</string>
+    <string name="achievements_unlocked">Відкрито</string>
+    <string name="achievements_how_to_unlock">Як відкрити</string>
+    <string name="achievements_change_icon_title">Змінити іконку додатку?</string>
+    <string name="achievements_confirm">Підтвердити</string>
+    <string name="achievements_cancel">Скасувати</string>
+    <string name="achievements_cat_vocabulary">Словник</string>
+    <string name="achievements_cat_level">Рівні</string>
+    <string name="achievements_cat_topic">Теми</string>
+    <string name="achievements_cat_streak">Серії</string>
+
+    <!-- ── System notifications ──────────────────────────────────────────── -->
+    <string name="notif_channel_name">Сповіщення</string>
+    <string name="notif_channel_desc">Досягнення та нагадування</string>
+    <string name="settings_system_notifications">Системні сповіщення</string>
+
+    <!-- ── Settings ──────────────────────────────────────────────────────── -->
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_developer">Developer</string>
+    <string name="settings_game_session">Ігрова сесія</string>
+    <string name="settings_language">Мова</string>
+    <string name="settings_language_system">Системна</string>
+    <string name="settings_language_learning">Мова вивчення</string>
+    <string name="settings_language_learning_desc">Мова речень і слів, які ти вивчаєш</string>
+    <string name="settings_language_interface">Інтерфейс</string>
+    <string name="settings_language_interface_desc">Мова кнопок і меню застосунку</string>
+    <string name="settings_save">Зберегти</string>
+    <string name="settings_reset_title">Почати спочатку?</string>
+    <string name="settings_reset_message">Збереження застосує налаштування та зітре поточний прогрес. Ти почнеш з самого початку.</string>
+    <string name="settings_reset_confirm">Так, почати спочатку</string>
+    <string name="settings_reset_cancel">Залишити як є</string>
+    <string name="reminder_goal_title">Денна ціль 🎯</string>
+    <string name="reminder_goal_body">Ще %1$d слів до сьогоднішньої цілі - закінчимо?</string>
+    <string name="reminder_monthly_title">Твій місяць 📈</string>
+    <string name="reminder_monthly_body">%1$d слів цього місяця! Закінчи сьогодні - це ще +%2$d 🚀</string>
+
+    <!-- ── Settings: game session ────────────────────────────────────────── -->
+    <string name="game_session_words_title">Кількість слів на день</string>
+    <string name="game_session_words_desc">Скільки нових слів ви хочете вивчати щодня</string>
+    <string name="game_session_difficulty_title">Складність</string>
+    <string name="game_session_difficulty_desc">Максимальний рівень слів, які можуть зустрітись у грі</string>
+    <string name="game_session_topics_title">Теми для вивчення</string>
+    <string name="game_session_topics_desc">Слова обираються з активних тем. Ви можете додавати або видаляти їх.</string>
+    <string name="game_session_add_topic_short">+ тема</string>
+    <string name="game_session_add_topic">Додати тему</string>
+
+    <!-- ── Mini-game: session results ────────────────────────────────────── -->
+    <string name="game_close">Закрити</string>
+    <string name="session_extra_title">Додатково для тебе</string>
+    <string name="session_stat_level">Рівень</string>
+    <string name="session_stat_words">Слів</string>
+    <string name="session_stat_days">Днів</string>
+    <string name="session_share_cd">Поділитись</string>
+    <string name="session_continue">Продовжити</string>
+
+    <!-- ── Home ──────────────────────────────────────────────────────────── -->
+    <string name="home_tasks_today">завдання на сьогодні</string>
+    <string name="home_estimated_minutes">▷ %1$d хвилин</string>
+    <string name="home_topic_selected">Вибрано</string>
+    <string name="home_topic_added">Додано</string>
+    <string name="home_topic_add">Додати</string>
+
+    <!-- ── Settings (Dev) ────────────────────────────────────────────────── -->
+    <string name="settings_back_cd">Назад</string>
+    <string name="settings_dev_title">Налаштування (Dev)</string>
+    <string name="settings_reset_desc">Скидає весь прогрес вивчення (картки, слова, бали). Гра почне нову сесію з нуля.</string>
+    <string name="settings_reset_button">Скинути все на нуль</string>
+    <string name="settings_next_day_desc">Імітує новий день: будує нове завдання, і сьогоднішня гра починає рахуватись у серію днів (для ачівок).</string>
+    <string name="settings_next_day_button">Наступний день (зсув: +%1$d)</string>
+    <string name="dev_skip_daily">Пропустити денне завдання</string>
+    <string name="dev_finish_task">Завершити завдання</string>
+    <string name="dev_reset_onboarding">Скинути онбординг (Onboarding)</string>
+    <string name="dev_show_onboarding">Показати онбординг</string>
+    <string name="dev_new_home_design">Новий дизайн головного екрану</string>
+    <string name="dev_test_notifications">Тест нотифікацій</string>
+    <string name="dev_delay_seconds">Затримка: %1$d сек</string>
+    <string name="dev_with_achievement_icon">З іконкою ачівки (фейк)</string>
+    <string name="dev_test_notification">Тест нотифікації</string>
+    <string name="dev_send_goal_reminder">Надіслати нагадування (ціль)</string>
+    <string name="dev_reminder_words_left">Залишилось слів: %1$d</string>
+    <string name="dev_preview_goal_reminder">Прев\'ю нагадування</string>
+    <string name="dev_reminder_monthly">Місячна мотивація</string>
+    <string name="dev_achievements_tools">Ачівки (Dev Tools)</string>
+    <string name="dev_results_screen">Екран результатів</string>
+    <string name="dev_test_notif_title">Тестова нотифікація</string>
+    <string name="dev_test_notif_body">Це просто тестове повідомлення з налаштувань.</string>
+
+    <!-- ── Share ─────────────────────────────────────────────────────────── -->
+    <string name="share_achievement_text">Я щойно здобув досягнення \"%1$s\" у додатку Bivr! 🏆 %2$s</string>
+    <string name="share_session_text">Сьогодні я вивчив %1$d нових слів за %2$d хвилин у Bivr! Мій стрік вже %3$d днів підряд 🔥 Приєднуйся: %4$s</string>
+    <!-- ── Review Request ────────────────────────────────────────────────── -->
+    <string name="review_request_title">Будемо раді якщо залишите відгук про наш додаток</string>
+    <string name="review_request_action">Оцінити</string>
+    <string name="review_request_close_cd">Закрити</string>
+
+    <!-- ── Report a problem (mini-game) ──────────────────────────────────── -->
+    <string name="report_action">Помилка</string>
+    <string name="report_title">Повідомити про помилку</string>
+    <string name="report_subtitle">Що не так у цьому завданні?</string>
+    <string name="report_send">Надіслати</string>
+    <string name="report_close_cd">Закрити</string>
+    <string name="report_sent_title">Дякуємо!</string>
+    <string name="report_sent_body">Ми отримали ваше повідомлення.</string>
+    <string name="report_reason_translation">Помилка в перекладі</string>
+    <string name="report_reason_sentence">Помилка в реченні чи прикладі</string>
+    <string name="report_reason_image">Невідповідне зображення</string>
+    <string name="report_reason_options">Помилка у варіантах відповіді</string>
+    <string name="report_reason_gameplay">Збій у міні-грі</string>
+    <string name="report_reason_other">Інше</string>
+
+    <!-- ── Sprint result (end-of-sprint screen) ──────────────────────────── -->
+    <string name="sprint_result_title">Спринт завершено</string>
+    <string name="sprint_result_survived">Ти дійшов до кінця! 🏆</string>
+    <string name="sprint_result_stake_left">Залишок ставки</string>
+    <string name="sprint_result_received">Отримано</string>
+    <string name="sprint_result_words">Слів вивчено</string>
+    <string name="sprint_result_next">На головну</string>
+    <string name="notif_channel_daily_goal_name">Щоденна норма</string>
+    <string name="notif_channel_daily_goal_desc">Вечірні нагадування для підтримки звички</string>
+
+    <string name="settings_notifications">Сповіщення</string>
+    <string name="settings_daily_goal_notifications">Щоденне нагадування</string>
+
+    <!-- ── Habit stake on gno.land ──────────────────────────────── -->
+    <string name="stake_title">Твоя ставка</string>
+    <string name="stake_more_cd">Ще</string>
+    <string name="stake_refresh">Оновити</string>
+    <string name="stake_view_chain">Подивитись на gno.land</string>
+    <string name="stake_address_copied">Адресу скопійовано</string>
+    <string name="stake_offline_title">Немає зв\'язку з мережею</string>
+    <string name="stake_offline_body">Ставка в безпеці в блокчейні. Перевір інтернет і спробуй ще раз.</string>
+    <string name="stake_try_again">Спробувати ще</string>
+    <string name="stake_rule_1_title">Пропустив — платиш</string>
+    <string name="stake_rule_1_desc" formatted="false">Кожне пропущене вікно віддає 5% ставки іншим учням.</string>
+    <string name="stake_rule_2_title">Вчись — і все твоє</string>
+    <string name="stake_rule_2_desc">Пройшов слова — застосунок записує це на gno.land.</string>
+    <string name="stake_rule_3_title">Дійди й забери більше</string>
+    <string name="stake_rule_3_desc" formatted="false">Повертаєш ставку плюс частку того, що втратили інші, мінус 15% комісії з цієї частки.</string>
+    <string name="stake_how_title">Як це працює</string>
+    <string name="stake_step_1">Створи тестовий гаманець і візьми безкоштовні тестові GNOT.</string>
+    <string name="stake_step_2">Постав на 30 днів або спробуй демо за 10 хвилин.</string>
+    <string name="stake_step_3">Вчись, здавай уроки й забери ставку з бонусом.</string>
+    <string name="stake_create_wallet">Створити тестовий гаманець</string>
+    <string name="stake_wallet_note">Тільки тестові монети. Ключ зберігається лише на цьому телефоні.</string>
+    <string name="stake_coins_title">Візьми безкоштовні тестові монети</string>
+    <string name="stake_coins_body">Потрібно щонайменше %1$s GNOT: ставка і трохи на комісії. Фаусет роздає їх безкоштовно. Натисни тут, щоб скопіювати адресу.</string>
+    <string name="stake_open_faucet">Відкрити фаусет</string>
+    <string name="stake_got_coins">Вже отримав — перевірити</string>
+    <string name="stake_balance">Баланс: %1$s GNOT</string>
+    <string name="stake_make">Зробити ставку</string>
+    <string name="stake_gate_intro_title">Ставка на звичку</string>
+    <string name="stake_gate_title">Постав на себе</string>
+    <string name="stake_continue">Продовжити</string>
+    <string name="stake_plan_month">30 днів</string>
+    <string name="stake_plan_demo">Демо 10 хв</string>
+    <string name="stake_gate_term">Спринт триває</string>
+    <string name="stake_term_month">30 днів</string>
+    <string name="stake_term_demo">10 хвилин</string>
+    <string name="stake_gate_window">Урок щонайменше раз на</string>
+    <string name="stake_window_month">36 годин</string>
+    <string name="stake_window_demo">3 хвилини</string>
+    <string name="stake_gate_miss">Ціна пропуску</string>
+    <string name="stake_gate_pool">Зараз у пулі</string>
+    <string name="stake_pool_value">Учнів: %1$d · %2$s GNOT</string>
+    <string name="stake_gate_cta">Поставити %1$s GNOT</string>
+    <string name="stake_gate_setup">Налаштувати тестовий гаманець</string>
+    <string name="stake_gate_skip">Просто повчитися</string>
+    <string name="stake_joining">Блокуємо ставку…</string>
+    <string name="stake_your_stake">Твоя ставка</string>
+    <string name="stake_ready_to_claim">Можна забрати</string>
+    <string name="stake_strip_day">День %1$d</string>
+    <string name="stake_strip_minute">Хв %1$d</string>
+    <string name="stake_window_open">Час здати урок</string>
+    <string name="stake_miss_in">Пропуск через %1$s</string>
+    <string name="stake_next_check_in">Наступний урок через %1$s</string>
+    <string name="stake_next_check_in_hint">Урок збережено. Він відправиться, коли вікно відкриється.</string>
+    <string name="stake_last_window">Останнє вікно здано. До зустрічі на фініші.</string>
+    <string name="stake_words_progress">Слів: %1$d з %2$d</string>
+    <string name="stake_learn_now">Вчити слова</string>
+    <string name="stake_check_in_now">Здати урок</string>
+    <string name="stake_checking_in">Записуємо в блокчейн…</string>
+    <string name="stake_stat_bonus">Твій бонус</string>
+    <string name="stake_stat_miss">Ціна пропуску</string>
+    <string name="stake_stat_ends">До фінішу</string>
+    <string name="stake_stat_missed">Пропущено</string>
+    <string name="stake_stat_learners">Учнів у пулі</string>
+    <string name="stake_stat_pool">Разом на кону</string>
+    <string name="stake_recent">Записано в блокчейні: %1$d</string>
+    <string name="stake_give_up">Здатися (−%1$s GNOT)</string>
+    <string name="stake_finished_title">Спринт пройдено</string>
+    <string name="stake_finished_body">Ставка і твоя частка бонусу чекають на тебе.</string>
+    <string name="stake_out_title">Ти вибув зі спринту</string>
+    <string name="stake_out_body">Пропущено забагато. Те, що лишилось від ставки, можна забрати.</string>
+    <string name="stake_claim">Забрати %1$s GNOT</string>
+    <string name="stake_claiming">Забираємо…</string>
+    <string name="stake_quit_title">Здатися?</string>
+    <string name="stake_quit_body" formatted="false">Ти виходиш зі спринту. 15% залишку ставки та бонус переходять тим, хто лишився.</string>
+    <string name="stake_quit_fee">−%1$s GNOT лишається в пулі</string>
+    <string name="stake_quit_back">повернеться на гаманець</string>
+    <string name="stake_quit_confirm">Так, здатися</string>
+    <string name="stake_error_network">Мережа не відповідає. Перевір інтернет і спробуй ще раз.</string>
+    <string name="stake_error_coins">Замало тестових GNOT. Візьми ще на фаусеті.</string>
+    <string name="stake_error_refused">Контракт відмовив: %1$s</string>
+    <string name="stake_joined_title">Ставку внесено</string>
+    <string name="stake_joined_body">Спринт почався. Вчи слова, щоб її зберегти.</string>
+    <string name="stake_checked_in_title">Урок зараховано</string>
+    <string name="stake_checked_in_body">Твої слова записані на gno.land.</string>
+    <string name="stake_quit_done_title">Ти вийшов зі спринту</string>
+    <string name="stake_claimed_title">Виплачено</string>
+    <string name="stake_returned_body">%1$s GNOT повернулись на гаманець.</string>
+    <string name="home_timer_check_in_open">Здай урок</string>
+    <string name="home_timer_check_in_within">Здати протягом</string>
+    <string name="home_timer_cooldown">Наступний урок</string>
+    <string name="home_timer_sprint">Спринт</string>
+    <string name="home_timer_sprint_over">Спринт завершено</string>
+    <string name="home_timer_stake_title">Ставка на звичку</string>
+    <string name="home_timer_stake_pick">Постав на себе</string>
+    <string name="sprint_result_missed">Пропущено вікон</string>
+    <string name="sprint_result_check_ins">Уроків здано</string>
+    <string name="reminder_stake_title">Не втрать ставку</string>
+    <string name="reminder_stake_body">Пройди урок зараз, бо пропуск коштує %1$s GNOT.</string>
+    <string name="notif_channel_stake_name">Ставка</string>
+    <string name="notif_channel_stake_desc">Дедлайни й пропуски спринту</string>
+    <string name="settings_stake_deadline_notifications">Нагадувати перед дедлайном ставки</string>
+    <string name="settings_stake_miss_notifications">Повідомляти про пропуски</string>
+    <string name="stake_deadline_notif_title">Скоро дедлайн уроку</string>
+    <string name="stake_deadline_notif_body">Залишилось %1$d год. Пропуск коштує %2$s GNOT.</string>
+    <string name="stake_missed_notif_title">Вікно пропущено</string>
+    <string name="stake_missed_notif_body">Уже %1$s GNOT твоєї ставки пішло іншим учням.</string>
+    <string name="settings_remove_topic_cd">Прибрати тему</string>
+    <string name="game_hint_tap">Натисни на слово, щоб побачити переклад</string>
+    <string name="game_hint_pick">Обери пропущене слово</string>
+    <string name="dev_show_review_popup">Показати вікно відгуку (тест)</string>
+    <string name="dev_app_icons_test">Іконки застосунку (тест)</string>
+
+    <!-- Stake: real coins, sending them out, the learner's record -->
+    <string name="stake_step_1_mainnet">Створи гаманець на цьому телефоні й переведи на нього трохи GNOT.</string>
+    <string name="stake_create_wallet_mainnet">Створити гаманець</string>
+    <string name="stake_wallet_note_mainnet">Справжні GNOT. Ключ лише на цьому телефоні: видалиш застосунок і він зникне, тож тримай малі суми.</string>
+    <string name="stake_coins_title_mainnet">Поповни гаманець</string>
+    <string name="stake_coins_body_mainnet">Надішли на цю адресу щонайменше %1$s GNOT: ставка плюс трохи на комісії та зберігання. Торкнись, щоб скопіювати.</string>
+    <string name="stake_copy_address">Скопіювати адресу</string>
+    <string name="stake_gate_setup_mainnet">Створити гаманець</string>
+    <string name="stake_error_coins_mainnet">У гаманці не вистачає GNOT.</string>
+    <string name="stake_risk_note">Це справжні гроші. Контракт без аудиту: став лише невеликі суми.</string>
+    <string name="stake_stat_streak">Серія</string>
+    <string name="stake_stat_lessons">Усього уроків</string>
+    <string name="stake_send_out">Вивести GNOT</string>
+    <string name="stake_send_to">Адреса отримувача</string>
+    <string name="stake_send_bad_address">Це не інша адреса g1….</string>
+    <string name="stake_send_amount">Сума, GNOT</string>
+    <string name="stake_send_everything">Усе</string>
+    <string name="stake_send_all">Надіслати все</string>
+    <string name="stake_send_cta">Надіслати %1$s GNOT</string>
+    <string name="stake_sending">Надсилаємо…</string>
+    <string name="stake_sent_title">Надіслано</string>
+    <string name="stake_sent_body">%1$s GNOT пішли з твого гаманця.</string>
+</resources>
+

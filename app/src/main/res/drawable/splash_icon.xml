@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Transparent icon for the system (Android 12+) splash, so it shows a clean
+     green fill with no icon flash — the centred "Vocabi." wordmark is drawn by
+     the Compose splash on top. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@android:color/transparent" />
+</shape>

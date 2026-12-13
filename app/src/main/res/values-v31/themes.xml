@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Android 12+ override of the base theme: replaces the gloomy dark
+         window-background splash with a bright brand splash (light background +
+         the V. logo). Mirrors the base theme's system-bar settings. -->
+    <style name="Theme.Bivr" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Gradient splash: the system splash background falls back to
+             windowBackground when windowSplashScreenBackground is unset, which
+             is the only way to get a gradient (that attr is color-only). -->
+        <item name="android:windowBackground">@drawable/splash_gradient</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_logo</item>
+    </style>
+</resources>

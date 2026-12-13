@@ -1,0 +1,47 @@
+<resources>
+    <!-- DRAFT machine translation — review before shipping. -->
+    <string name="ach_words_10_title">Pierwsze słowa</string>
+    <string name="ach_words_10_desc">Naucz się 10 słów</string>
+    <string name="ach_words_50_title">Słownictwo</string>
+    <string name="ach_words_50_desc">Naucz się 50 słów</string>
+    <string name="ach_words_150_title">Erudyta</string>
+    <string name="ach_words_150_desc">Naucz się 150 słów</string>
+    <string name="ach_words_500_title">Poliglota</string>
+    <string name="ach_words_500_desc">Naucz się 500 słów</string>
+
+    <string name="ach_level_a1_title">Poziom A1</string>
+    <string name="ach_level_a1_desc">Osiągnij poziom A1</string>
+    <string name="ach_level_a2_title">Poziom A2</string>
+    <string name="ach_level_a2_desc">Osiągnij poziom A2</string>
+    <string name="ach_level_b1_title">Poziom B1</string>
+    <string name="ach_level_b1_desc">Osiągnij poziom B1</string>
+    <string name="ach_level_b2_title">Poziom B2</string>
+    <string name="ach_level_b2_desc">Osiągnij poziom B2</string>
+    <string name="ach_level_c1_title">Poziom C1</string>
+    <string name="ach_level_c1_desc">Osiągnij poziom C1</string>
+    <string name="ach_level_c2_title">Poziom C2</string>
+    <string name="ach_level_c2_desc">Osiągnij poziom C2</string>
+
+    <string name="ach_topic_animals_title">Zoolog</string>
+    <string name="ach_topic_animals_desc">Naucz się wszystkich słów z tematu «animals»</string>
+
+    <string name="ach_streak_3_title">Rozgrzewka</string>
+    <string name="ach_streak_3_desc">Graj 3 dni z rzędu</string>
+    <string name="ach_streak_7_title">Tydzień ognia</string>
+    <string name="ach_streak_7_desc">Graj 7 dni z rzędu</string>
+    <string name="ach_streak_30_title">Miesiąc ognia</string>
+    <string name="ach_streak_30_desc">Graj 30 dni z rzędu</string>
+
+    <string name="ach_words_1000_title">Mistrz słów</string>
+    <string name="ach_words_1000_desc">Naucz się 1000 słów</string>
+
+    <string name="ach_beta_title">Dzięki za betatesty</string>
+    <string name="ach_beta_desc">Dziękujemy, że jesteś z nami od początku</string>
+
+    <string name="icon_default_name">Klasyczna</string>
+    <string name="icon_bronze_name">Brązowy bóbr</string>
+    <string name="icon_silver_name">Srebrny bóbr</string>
+    <string name="icon_gold_name">Złoty bóbr</string>
+    <string name="icon_scholar_name">Bóbr naukowiec</string>
+    <string name="icon_streak_name">Ognisty bóbr</string>
+</resources>

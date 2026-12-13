@@ -1,0 +1,47 @@
+<resources>
+    <!-- DRAFT machine translation — review before shipping. -->
+    <string name="ach_words_10_title">First words</string>
+    <string name="ach_words_10_desc">Learn 10 words</string>
+    <string name="ach_words_50_title">Vocabulary</string>
+    <string name="ach_words_50_desc">Learn 50 words</string>
+    <string name="ach_words_150_title">Word buff</string>
+    <string name="ach_words_150_desc">Learn 150 words</string>
+    <string name="ach_words_500_title">Polyglot</string>
+    <string name="ach_words_500_desc">Learn 500 words</string>
+
+    <string name="ach_level_a1_title">Level A1</string>
+    <string name="ach_level_a1_desc">Reach level A1</string>
+    <string name="ach_level_a2_title">Level A2</string>
+    <string name="ach_level_a2_desc">Reach level A2</string>
+    <string name="ach_level_b1_title">Level B1</string>
+    <string name="ach_level_b1_desc">Reach level B1</string>
+    <string name="ach_level_b2_title">Level B2</string>
+    <string name="ach_level_b2_desc">Reach level B2</string>
+    <string name="ach_level_c1_title">Level C1</string>
+    <string name="ach_level_c1_desc">Reach level C1</string>
+    <string name="ach_level_c2_title">Level C2</string>
+    <string name="ach_level_c2_desc">Reach level C2</string>
+
+    <string name="ach_topic_animals_title">Zoologist</string>
+    <string name="ach_topic_animals_desc">Learn every word in the «animals» topic</string>
+
+    <string name="ach_streak_3_title">Warm-up</string>
+    <string name="ach_streak_3_desc">Play 3 days in a row</string>
+    <string name="ach_streak_7_title">Week of fire</string>
+    <string name="ach_streak_7_desc">Play 7 days in a row</string>
+    <string name="ach_streak_30_title">Month of fire</string>
+    <string name="ach_streak_30_desc">Play 30 days in a row</string>
+
+    <string name="ach_words_1000_title">Word master</string>
+    <string name="ach_words_1000_desc">Learn 1000 words</string>
+
+    <string name="ach_beta_title">Thanks for beta testing</string>
+    <string name="ach_beta_desc">Thank you for being with us from the start</string>
+
+    <string name="icon_default_name">Classic</string>
+    <string name="icon_bronze_name">Bronze beaver</string>
+    <string name="icon_silver_name">Silver beaver</string>
+    <string name="icon_gold_name">Gold beaver</string>
+    <string name="icon_scholar_name">Scholar beaver</string>
+    <string name="icon_streak_name">Fiery beaver</string>
+</resources>

@@ -1,0 +1,47 @@
+<resources>
+    <!-- DRAFT machine translation — review before shipping. -->
+    <string name="ach_words_10_title">Erste Wörter</string>
+    <string name="ach_words_10_desc">Lerne 10 Wörter</string>
+    <string name="ach_words_50_title">Wortschatz</string>
+    <string name="ach_words_50_desc">Lerne 50 Wörter</string>
+    <string name="ach_words_150_title">Gelehrter</string>
+    <string name="ach_words_150_desc">Lerne 150 Wörter</string>
+    <string name="ach_words_500_title">Polyglott</string>
+    <string name="ach_words_500_desc">Lerne 500 Wörter</string>
+
+    <string name="ach_level_a1_title">Niveau A1</string>
+    <string name="ach_level_a1_desc">Erreiche Niveau A1</string>
+    <string name="ach_level_a2_title">Niveau A2</string>
+    <string name="ach_level_a2_desc">Erreiche Niveau A2</string>
+    <string name="ach_level_b1_title">Niveau B1</string>
+    <string name="ach_level_b1_desc">Erreiche Niveau B1</string>
+    <string name="ach_level_b2_title">Niveau B2</string>
+    <string name="ach_level_b2_desc">Erreiche Niveau B2</string>
+    <string name="ach_level_c1_title">Niveau C1</string>
+    <string name="ach_level_c1_desc">Erreiche Niveau C1</string>
+    <string name="ach_level_c2_title">Niveau C2</string>
+    <string name="ach_level_c2_desc">Erreiche Niveau C2</string>
+
+    <string name="ach_topic_animals_title">Zoologe</string>
+    <string name="ach_topic_animals_desc">Lerne alle Wörter des Themas «animals»</string>
+
+    <string name="ach_streak_3_title">Aufwärmen</string>
+    <string name="ach_streak_3_desc">Spiele 3 Tage in Folge</string>
+    <string name="ach_streak_7_title">Woche des Feuers</string>
+    <string name="ach_streak_7_desc">Spiele 7 Tage in Folge</string>
+    <string name="ach_streak_30_title">Monat des Feuers</string>
+    <string name="ach_streak_30_desc">Spiele 30 Tage in Folge</string>
+
+    <string name="ach_words_1000_title">Wortmeister</string>
+    <string name="ach_words_1000_desc">Lerne 1000 Wörter</string>
+
+    <string name="ach_beta_title">Danke fürs Betatesten</string>
+    <string name="ach_beta_desc">Danke, dass du von Anfang an dabei bist</string>
+
+    <string name="icon_default_name">Klassisch</string>
+    <string name="icon_bronze_name">Bronzener Biber</string>
+    <string name="icon_silver_name">Silberner Biber</string>
+    <string name="icon_gold_name">Goldener Biber</string>
+    <string name="icon_scholar_name">Gelehrter Biber</string>
+    <string name="icon_streak_name">Feuriger Biber</string>
+</resources>

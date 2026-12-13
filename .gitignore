@@ -1,0 +1,38 @@
+*.iml
+.gradle
+local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+build/
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+
+# The scripts in scripts/ need no packages
+node_modules/
+
+# Generated card pictures live in storage, not in git
+content/images/
+content/cutout/
+__pycache__/
+
+# Kotlin/AS session leftovers
+.kotlin/
+*.hprof
+
+# IDE state
+.idea/
+
+# Left from the previous version of the app; no build plugin reads it
+app/google-services.json
+
+# One-off database repair and its backup
+content/fix-old.sql
+content/fix-old-backup.json
+content/fix_old.py

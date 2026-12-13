@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The wallet's key is sealed by this phone's Keystore, so a copy of it on
+     another phone would be useless. Neither it nor the words waiting for a
+     check-in leave the device. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="bivr_wallet.xml" />
+        <exclude domain="sharedpref" path="bivr_lesson.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="bivr_wallet.xml" />
+        <exclude domain="sharedpref" path="bivr_lesson.xml" />
+    </device-transfer>
+</data-extraction-rules>

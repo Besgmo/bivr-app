@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Bivr</string>
+
+    <!-- ── Home ──────────────────────────────────────────────────────────── -->
+    <string name="home_add_to_task">Add to task</string>
+    <string name="home_quick_topics">Quick topics</string>
+    <string name="home_challenge_today">Today</string>
+    <string name="home_today_task">Today\'s task</string>
+    <string name="home_completed_percent">Completed %1$d%%</string>
+    <string name="home_settings_cd">Settings</string>
+    <string name="home_replay_cd">Review learned words</string>
+    <string name="home_replay_label">Review learned words</string>
+    <string name="home_play_completed">Done</string>
+
+    <!-- Bilingual greeting: English headline (the language being learned) +
+         native subtitle. The "native" line is translated per content language. -->
+    <string name="greeting_morning_en">Good morning!</string>
+    <string name="greeting_morning_native">Good morning!</string>
+    <string name="greeting_afternoon_en">Good afternoon!</string>
+    <string name="greeting_afternoon_native">Good afternoon!</string>
+    <string name="greeting_evening_en">Good evening!</string>
+    <string name="greeting_evening_native">Good evening!</string>
+    <string name="greeting_night_en">Good night!</string>
+    <string name="greeting_night_native">Good night!</string>
+
+    <plurals name="minutes">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d mins</item>
+    </plurals>
+
+    <!-- Topic-card word-count chip, e.g. "+12 слів". -->
+    <plurals name="topic_words">
+        <item quantity="one">+%1$d word</item>
+        <item quantity="other">+%1$d words</item>
+    </plurals>
+
+    <!-- ── Onboarding ────────────────────────────────────────────────────── -->
+    <!-- Step subtitle shows progress, e.g. "Крок 1/3". -->
+    <string name="onboarding_step">Step %1$d/%2$d</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_continue">Continue</string>
+
+    <!-- Splash / intro -->
+    <string name="onboarding_splash_title">Time to discover new words</string>
+    <string name="onboarding_intro_subtitle">Learn at your own pace. We are just a handy tool for expanding your vocabulary.</string>
+
+    <!-- Language step -->
+    <string name="onboarding_language_title">Choose a language to learn words</string>
+    <string name="onboarding_language_subtitle">Choose a language and start expanding your vocabulary right now.</string>
+    <string name="onboarding_lang_english">English</string>
+    <string name="onboarding_lang_spanish">Spanish</string>
+    <string name="onboarding_lang_polish">Polish</string>
+    <string name="onboarding_lang_german">German</string>
+    <string name="onboarding_lang_french">French</string>
+    <string name="onboarding_lang_ukrainian">Ukrainian</string>
+
+    <!-- Topic step -->
+    <string name="onboarding_topic_title">Choose a few categories</string>
+    <string name="onboarding_topic_subtitle">And we\'ll generate words and sentences based on your interests</string>
+
+    <!-- Goals step -->
+    <string name="onboarding_goals_title">Find your word-learning pace</string>
+    <string name="onboarding_goals_subtitle">Pick a daily goal and we\'ll tune the task size to your rhythm.</string>
+    <string name="onboarding_goals_level">Level</string>
+    <string name="onboarding_goals_words_per_day">Words per day</string>
+    <string name="onboarding_words_per_month">Words per month</string>
+    <string name="onboarding_words_fact_5">Enough for basic greetings and simple phrases.</string>
+    <string name="onboarding_words_fact_10">Plenty for short everyday dialogues.</string>
+    <string name="onboarding_words_fact_15" formatted="false">Cover about 60% of everyday conversations.</string>
+    <string name="onboarding_words_fact_20">Cover most everyday topics.</string>
+    <string name="onboarding_words_fact_25">A fast track to fluent conversation.</string>
+    <string name="onboarding_goals_difficulty">Difficulty</string>
+    <string name="onboarding_diff_beginner">Beginner</string>
+    <string name="onboarding_diff_medium">Intermediate</string>
+    <string name="onboarding_diff_advanced">Advanced</string>
+    <string name="onboarding_goals_finish">Start learning</string>
+
+    <!-- ── Mini-game ─────────────────────────────────────────────────────── -->
+    <string name="game_step">Step %1$d</string>
+    <string name="game_action_learn">Learn</string>
+    <string name="game_back">Back</string>
+    <string name="game_praise">Well done, keep it up!</string>
+
+    <plurals name="points">
+        <item quantity="one">%1$d point</item>
+        <item quantity="other">%1$d points</item>
+    </plurals>
+
+    <string name="session_complete_title">Session completed! 🎉</string>
+    <string name="session_complete_body">Stickers learned: %1$d</string>
+    <string name="session_empty_title">No new words yet</string>
+    <string name="session_empty_body">You have learned all available words. New ones will appear when we add more cards to the catalog.</string>
+    <string name="nav_home">Home</string>
+    <string name="session_play_more">Play another topic</string>
+
+    <string name="game_empty_title">Nothing here yet.</string>
+    <string name="game_empty_body">Check your connection - new cards will arrive automatically.</string>
+    <string name="game_load_failed_title">Failed to load</string>
+    <string name="game_load_failed_body">Check your connection and try again.</string>
+    <string name="game_retry">Try again</string>
+
+    <!-- ── Achievements ──────────────────────────────────────────────────── -->
+    <string name="achievements_title">Achievements</string>
+    <string name="achievements_subtitle">Your progress</string>
+    <string name="achievements_close_cd">Close</string>
+    <string name="achievements_share_cd">Share</string>
+    <string name="achievements_icons_title">App icons</string>
+    <string name="achievements_icon_active">Active</string>
+    <string name="achievements_unlocked">Unlocked</string>
+    <string name="achievements_how_to_unlock">How to unlock</string>
+    <string name="achievements_change_icon_title">Change the app icon?</string>
+    <string name="achievements_confirm">Confirm</string>
+    <string name="achievements_cancel">Cancel</string>
+    <string name="achievements_cat_vocabulary">Vocabulary</string>
+    <string name="achievements_cat_level">Levels</string>
+    <string name="achievements_cat_topic">Topics</string>
+    <string name="achievements_cat_streak">Streaks</string>
+
+    <!-- ── System notifications ──────────────────────────────────────────── -->
+    <string name="notif_channel_name">Notifications</string>
+    <string name="notif_channel_desc">Achievements and reminders</string>
+    <string name="settings_system_notifications">System notifications</string>
+
+    <!-- ── Settings ──────────────────────────────────────────────────────── -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_developer">Developer</string>
+    <string name="settings_game_session">Game session</string>
+    <string name="settings_language">App language</string>
+    <string name="settings_language_system">System</string>
+
+    <!-- ── Settings: game session ────────────────────────────────────────── -->
+    <string name="game_session_words_title">Words per day</string>
+    <string name="game_session_words_desc">How many new words you want to learn each day</string>
+    <string name="game_session_difficulty_title">Difficulty</string>
+    <string name="game_session_difficulty_desc">The maximum word level that can appear in the game</string>
+    <string name="game_session_topics_title">Topics to learn</string>
+    <string name="game_session_topics_desc">Words are selected from active topics. You can add or remove them.</string>
+    <string name="game_session_add_topic_short">+ topic</string>
+    <string name="game_session_add_topic">Add topic</string>
+
+    <!-- ── Mini-game: session results ────────────────────────────────────── -->
+    <string name="game_close">Close</string>
+    <string name="session_extra_title">Extra for you</string>
+    <string name="session_stat_level">Level</string>
+    <string name="session_stat_words">Words</string>
+    <string name="session_stat_days">Days</string>
+    <string name="session_share_cd">Share</string>
+    <string name="session_continue">Continue</string>
+
+    <!-- ── Home ──────────────────────────────────────────────────────────── -->
+    <string name="home_tasks_today">tasks for today</string>
+    <string name="home_estimated_minutes">▷ %1$d minutes</string>
+    <string name="home_topic_selected">Selected</string>
+    <string name="home_topic_added">Added</string>
+    <string name="home_topic_add">Add</string>
+
+    <!-- ── Settings (Dev) ────────────────────────────────────────────────── -->
+    <string name="settings_back_cd">Back</string>
+    <string name="settings_dev_title">Settings (Dev)</string>
+    <string name="settings_reset_desc">Resets all learning progress (cards, words, points). The game will start a new session from scratch.</string>
+    <string name="settings_reset_button">Reset everything</string>
+    <string name="settings_next_day_desc">Simulates a new day: builds a new task, and today\'s game starts counting towards the streak (for achievements).</string>
+    <string name="settings_next_day_button">Next day (offset: +%1$d)</string>
+    <string name="dev_skip_daily">Skip the daily task</string>
+    <string name="dev_finish_task">Complete the task</string>
+    <string name="dev_reset_onboarding">Reset onboarding</string>
+    <string name="dev_show_onboarding">Show onboarding</string>
+    <string name="dev_new_home_design">New home screen design</string>
+    <string name="dev_test_notifications">Test notifications</string>
+    <string name="dev_delay_seconds">Delay: %1$d sec</string>
+    <string name="dev_with_achievement_icon">With achievement icon (fake)</string>
+    <string name="dev_test_notification">Test notification</string>
+    <string name="dev_achievements_tools">Achievements (Dev Tools)</string>
+    <string name="dev_results_screen">Results screen</string>
+    <string name="dev_test_notif_title">Test notification</string>
+    <string name="dev_test_notif_body">This is just a test message from settings.</string>
+
+    <!-- ── Share ─────────────────────────────────────────────────────────── -->
+    <string name="share_achievement_text">I just unlocked the \"%1$s\" achievement in Bivr! 🏆 %2$s</string>
+    <string name="share_session_text">Today I learned %1$d new words in %2$d minutes in Bivr! My streak is %3$d days in a row 🔥 Join me: %4$s</string>
+    <string name="app_link" translatable="false">https://bivr.io</string>
+    <string name="settings_save">Save</string>
+    <string name="settings_reset_title">Start over?</string>
+    <string name="settings_reset_message">Saving will apply your settings and erase current progress. You will start from the very beginning.</string>
+    <string name="settings_reset_confirm">Yes, start over</string>
+    <string name="settings_reset_cancel">Keep as is</string>
+    <string name="reminder_goal_title">Daily goal 🎯</string>
+    <string name="reminder_goal_body">%1$d words left to hit today’s goal - finish up?</string>
+    <string name="reminder_monthly_title">Your month 📈</string>
+    <string name="reminder_monthly_body">%1$d words this month! Finish today for +%2$d more 🚀</string>
+    <!-- ── Review Request ────────────────────────────────────────────────── -->
+    <string name="review_request_title">We would be glad if you leave a review about our app</string>
+    <string name="review_request_action">Rate App</string>
+    <string name="review_request_close_cd">Close</string>
+
+    <!-- ── Report a problem (mini-game) ──────────────────────────────────── -->
+    <string name="report_action">Report</string>
+    <string name="report_title">Report a problem</string>
+    <string name="report_subtitle">What\'s wrong with this task?</string>
+    <string name="report_send">Send</string>
+    <string name="report_close_cd">Close</string>
+    <string name="report_sent_title">Thank you!</string>
+    <string name="report_sent_body">We\'ve received your report.</string>
+    <string name="report_reason_translation">Translation error</string>
+    <string name="report_reason_sentence">Mistake in the sentence or example</string>
+    <string name="report_reason_image">Wrong or unrelated image</string>
+    <string name="report_reason_options">Wrong answer options</string>
+    <string name="report_reason_gameplay">Mini-game glitch</string>
+    <string name="report_reason_other">Other</string>
+
+    <!-- ── Sprint result (end-of-sprint screen) ──────────────────────────── -->
+    <string name="sprint_result_title">Sprint complete</string>
+    <string name="sprint_result_survived">You made it to the end! 🏆</string>
+    <string name="sprint_result_stake_left">Stake left</string>
+    <string name="sprint_result_received">Received</string>
+    <string name="sprint_result_words">Words learned</string>
+    <string name="sprint_result_next">Home</string>
+    <string name="notif_channel_daily_goal_name">Daily Goal</string>
+    <string name="notif_channel_daily_goal_desc">Evening reminders to complete your learning goal</string>
+
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_daily_goal_notifications">Daily Goal Reminder</string>
+
+    <!-- ── Habit stake on gno.land ──────────────────────────────── -->
+    <string name="stake_title">Your stake</string>
+    <string name="stake_more_cd">More</string>
+    <string name="stake_refresh">Refresh</string>
+    <string name="stake_view_chain">View on gno.land</string>
+    <string name="stake_address_copied">Address copied</string>
+    <string name="stake_offline_title">Can\'t reach the network</string>
+    <string name="stake_offline_body">Your stake is safe on the chain. Check your connection and try again.</string>
+    <string name="stake_try_again">Try again</string>
+    <string name="stake_rule_1_title">Miss it, pay for it</string>
+    <string name="stake_rule_1_desc" formatted="false">Every missed window moves 5% of your stake to the other learners.</string>
+    <string name="stake_rule_2_title">Learn to keep it</string>
+    <string name="stake_rule_2_desc">Finish your words and the app records it on gno.land.</string>
+    <string name="stake_rule_3_title">Finish and take more</string>
+    <string name="stake_rule_3_desc" formatted="false">You get your stake back plus a share of what others lost, minus a 15% fee on that share.</string>
+    <string name="stake_how_title">How it works</string>
+    <string name="stake_step_1">Create a test wallet and get free test GNOT.</string>
+    <string name="stake_step_2">Stake for 30 days, or try the 10-minute demo.</string>
+    <string name="stake_step_3">Learn, check in, claim your stake and bonus.</string>
+    <string name="stake_create_wallet">Create test wallet</string>
+    <string name="stake_wallet_note">Test coins only. The key stays on this phone.</string>
+    <string name="stake_coins_title">Get free test coins</string>
+    <string name="stake_coins_body">You need at least %1$s GNOT: the stake plus a little for fees. The faucet gives them for free. Tap here to copy your address.</string>
+    <string name="stake_open_faucet">Open the faucet</string>
+    <string name="stake_got_coins">I\'ve got them, check again</string>
+    <string name="stake_balance">Balance: %1$s GNOT</string>
+    <string name="stake_make">Make a stake</string>
+    <string name="stake_gate_intro_title">Stake on your habit</string>
+    <string name="stake_gate_title">Back yourself</string>
+    <string name="stake_continue">Continue</string>
+    <string name="stake_plan_month">30 days</string>
+    <string name="stake_plan_demo">10-min demo</string>
+    <string name="stake_gate_term">Sprint length</string>
+    <string name="stake_term_month">30 days</string>
+    <string name="stake_term_demo">10 minutes</string>
+    <string name="stake_gate_window">Check in at least every</string>
+    <string name="stake_window_month">36 hours</string>
+    <string name="stake_window_demo">3 minutes</string>
+    <string name="stake_gate_miss">A miss costs</string>
+    <string name="stake_gate_pool">In this pool now</string>
+    <string name="stake_pool_value">Learners: %1$d · %2$s GNOT</string>
+    <string name="stake_gate_cta">Stake %1$s GNOT</string>
+    <string name="stake_gate_setup">Set up test wallet</string>
+    <string name="stake_gate_skip">Just practice</string>
+    <string name="stake_joining">Locking your stake…</string>
+    <string name="stake_your_stake">Your stake</string>
+    <string name="stake_ready_to_claim">Ready to claim</string>
+    <string name="stake_strip_day">Day %1$d</string>
+    <string name="stake_strip_minute">Min %1$d</string>
+    <string name="stake_window_open">Check-in is open</string>
+    <string name="stake_miss_in">Miss in %1$s</string>
+    <string name="stake_next_check_in">Next check-in in %1$s</string>
+    <string name="stake_next_check_in_hint">Lesson saved. It goes out when the window opens.</string>
+    <string name="stake_last_window">Last window done. See you at the finish.</string>
+    <string name="stake_words_progress">%1$d of %2$d words</string>
+    <string name="stake_learn_now">Learn words</string>
+    <string name="stake_check_in_now">Check in now</string>
+    <string name="stake_checking_in">Writing to the chain…</string>
+    <string name="stake_stat_bonus">Your bonus</string>
+    <string name="stake_stat_miss">A miss costs</string>
+    <string name="stake_stat_ends">Ends in</string>
+    <string name="stake_stat_missed">Missed</string>
+    <string name="stake_stat_learners">Learners in</string>
+    <string name="stake_stat_pool">Staked together</string>
+    <string name="stake_recent">Check-ins on chain: %1$d</string>
+    <string name="stake_give_up">Give up (−%1$s GNOT)</string>
+    <string name="stake_finished_title">Sprint finished</string>
+    <string name="stake_finished_body">Your stake and your share of the bonus are ready.</string>
+    <string name="stake_out_title">You\'re out of this sprint</string>
+    <string name="stake_out_body">Too many windows were missed. What\'s left of your stake is yours to take back.</string>
+    <string name="stake_claim">Claim %1$s GNOT</string>
+    <string name="stake_claiming">Claiming…</string>
+    <string name="stake_quit_title">Give up?</string>
+    <string name="stake_quit_body" formatted="false">You leave the sprint. 15% of what is left, and your bonus, go to those who stay.</string>
+    <string name="stake_quit_fee">−%1$s GNOT stays in the pool</string>
+    <string name="stake_quit_back">comes back to your wallet</string>
+    <string name="stake_quit_confirm">Yes, give up</string>
+    <string name="stake_error_network">The network didn\'t answer. Check your connection and try again.</string>
+    <string name="stake_error_coins">Not enough test GNOT. Get more from the faucet.</string>
+    <string name="stake_error_refused">The contract said no: %1$s</string>
+    <string name="stake_joined_title">Stake locked</string>
+    <string name="stake_joined_body">Your sprint has started. Learn words to keep it.</string>
+    <string name="stake_checked_in_title">Lesson recorded</string>
+    <string name="stake_checked_in_body">Your words are on gno.land.</string>
+    <string name="stake_quit_done_title">You left the sprint</string>
+    <string name="stake_claimed_title">Paid out</string>
+    <string name="stake_returned_body">%1$s GNOT are back in your wallet.</string>
+    <string name="home_timer_check_in_open">Check-in open</string>
+    <string name="home_timer_check_in_within">Check in within</string>
+    <string name="home_timer_cooldown">Next check-in</string>
+    <string name="home_timer_sprint">Sprint</string>
+    <string name="home_timer_sprint_over">Sprint over</string>
+    <string name="home_timer_stake_title">Habit stake</string>
+    <string name="home_timer_stake_pick">Back yourself</string>
+    <string name="sprint_result_missed">Missed windows</string>
+    <string name="sprint_result_check_ins">Check-ins</string>
+    <string name="reminder_stake_title">Keep your stake</string>
+    <string name="reminder_stake_body">Learn now: a miss costs %1$s GNOT.</string>
+    <string name="notif_channel_stake_name">Stake</string>
+    <string name="notif_channel_stake_desc">Sprint deadlines and misses</string>
+    <string name="settings_stake_deadline_notifications">Warn before a stake deadline</string>
+    <string name="settings_stake_miss_notifications">Tell me about misses</string>
+    <string name="stake_deadline_notif_title">Check-in deadline is close</string>
+    <string name="stake_deadline_notif_body">%1$d h left. A miss costs %2$s GNOT.</string>
+    <string name="stake_missed_notif_title">You missed a window</string>
+    <string name="stake_missed_notif_body">%1$s GNOT of your stake has gone to the other learners so far.</string>
+    <string name="settings_remove_topic_cd">Remove topic</string>
+    <string name="game_hint_tap">Tap a word to see its meaning</string>
+    <string name="game_hint_pick">Pick the missing word</string>
+    <string name="settings_language_learning">Learning language</string>
+    <string name="settings_language_learning_desc">The language of the words and sentences you study</string>
+    <string name="settings_language_interface">Interface</string>
+    <string name="settings_language_interface_desc">The language of app buttons and menus</string>
+    <string name="dev_send_goal_reminder">Send reminder (goal)</string>
+    <string name="dev_reminder_words_left">Words left: %1$d</string>
+    <string name="dev_preview_goal_reminder">Preview reminder</string>
+    <string name="dev_reminder_monthly">Monthly motivation</string>
+    <string name="dev_show_review_popup">Show review popup (test)</string>
+    <string name="dev_app_icons_test">App icons (test)</string>
+
+    <!-- Stake: real coins, sending them out, the learner's record -->
+    <string name="stake_step_1_mainnet">Create a wallet on this phone and send it a little GNOT.</string>
+    <string name="stake_create_wallet_mainnet">Create wallet</string>
+    <string name="stake_wallet_note_mainnet">Real GNOT. The key stays on this phone only: deleting the app loses it, so keep small amounts.</string>
+    <string name="stake_coins_title_mainnet">Add GNOT to your wallet</string>
+    <string name="stake_coins_body_mainnet">Send at least %1$s GNOT to this address: the stake plus a little for fees and storage. Tap to copy it.</string>
+    <string name="stake_copy_address">Copy address</string>
+    <string name="stake_gate_setup_mainnet">Set up wallet</string>
+    <string name="stake_error_coins_mainnet">Not enough GNOT in your wallet.</string>
+    <string name="stake_risk_note">Real money. The contract is not audited: stake small amounts only.</string>
+    <string name="stake_stat_streak">Streak</string>
+    <string name="stake_stat_lessons">All lessons</string>
+    <string name="stake_send_out">Send GNOT out</string>
+    <string name="stake_send_to">To address</string>
+    <string name="stake_send_bad_address">That is not another g1… address.</string>
+    <string name="stake_send_amount">Amount, GNOT</string>
+    <string name="stake_send_everything">Everything</string>
+    <string name="stake_send_all">Send everything</string>
+    <string name="stake_send_cta">Send %1$s GNOT</string>
+    <string name="stake_sending">Sending…</string>
+    <string name="stake_sent_title">Sent</string>
+    <string name="stake_sent_body">%1$s GNOT left your wallet.</string>
+</resources>
+
