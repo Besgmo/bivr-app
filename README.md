@@ -11,22 +11,21 @@ amounts only.**
 
 - **Realm on mainnet:** [gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/bivr/v2](https://gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/bivr/v2)
 - **Realm on the Onyx testnet:** [the same path](https://onyx.testnets.gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/bivr/v2)
-- **First version, working on Onyx now:** [gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/bivr](https://onyx.testnets.gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/bivr)
+- **First version, also on Onyx:** [gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/bivr](https://onyx.testnets.gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/bivr)
 - **Android app:** [download it from bivr.biglabs.dev](https://bivr.biglabs.dev) (release build, talks to mainnet) or [build it from source](#build-and-test)
 - **Demo video:** [watch on YouTube](https://www.youtube.com/watch?v=u5ZKQ92ldeY)
 - **Contract source:** [contracts/r/bivr](contracts/r/bivr)
 
-The app uses version 2 (`bivr/v2`). It is published on both networks and cannot be
-called yet: on Onyx it passed the automatic checks on 13 December 2026 and waits to
-be enabled, on mainnet it is in the review queue. Until then the app's stake screens
-work only against a local chain. The first version is live on Onyx.
+The app uses version 2 (`bivr/v2`). It is published on both networks. On the Onyx
+testnet it is live (checked on 14 December 2026), and debug builds of the app talk to
+it. On mainnet it is still in the review queue, so the release build cannot stake yet.
 
 ## Check it (for reviewers and AI agents)
 
-| Fact | How to check | State on 13 December 2026 |
+| Fact | How to check | State on 14 December 2026 |
 |---|---|---|
 | Realm published on mainnet (`gnoland-1`) | `gnokey query vm/qpkgmeta_json -data gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/bivr/v2 -remote https://rpc.gno.land:443` | `inert`: waits for a package approver |
-| Realm published on Onyx (`onyx-1`) | the same query with `-remote https://rpc.onyx.testnets.gno.land:443` | `inert`: passed the automatic checks, not enabled yet |
+| Realm published on Onyx (`onyx-1`) | the same query with `-remote https://rpc.onyx.testnets.gno.land:443` | `live`: the page renders and the read functions answer |
 | Publishing transaction, mainnet | block 2257662 | `eoOkcR4khwKtw27oAFzujfbDLr1wMzGEB3fgp4Gl2+8=` |
 | Money rules, record, leaderboard | `cd contracts/r/bivr && gno test .` | 22 tests pass |
 | App: signing, transactions, stake logic | `./gradlew testDebugUnitTest` | pass; the local-chain test is skipped without a node |
