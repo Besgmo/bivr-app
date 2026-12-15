@@ -20,6 +20,15 @@ class StakePhaseTest {
     }
 
     @Test
+    fun `a wallet that had a sprint needs a smaller reserve`() {
+        val paid = sprint(status = SprintStatus.Finished, claimed = true)
+        assertEquals(StakePhase.NeedsCoins, stakePhase(true, Gnot + RejoinReserveUgnot - 1, paid, Gnot))
+        assertEquals(StakePhase.Joinable, stakePhase(true, Gnot + RejoinReserveUgnot, paid, Gnot))
+        // The wallet that was stuck on the screen: 1.33 GNOT and a minimum stake of 0.1.
+        assertEquals(StakePhase.Joinable, stakePhase(true, 1_332_800, paid, 100_000))
+    }
+
+    @Test
     fun `a running sprint shows even with an empty wallet`() {
         val running = sprint()
         assertEquals(StakePhase.Active(running), stakePhase(true, 0, running, Gnot))

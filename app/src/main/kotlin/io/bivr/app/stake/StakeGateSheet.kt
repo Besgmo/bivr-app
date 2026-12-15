@@ -159,7 +159,7 @@ private fun AmountStep(
     val tenth = ChainConfig.UgnotPerGnot / 10
     val lowest = ((pool?.minStake ?: tenth) / tenth).toInt()
     val highest = ((pool?.maxStake ?: (MaxPickedTenths * tenth)) / tenth).toInt()
-    val most = ((state.balance - GasReserveUgnot) / tenth).toInt().coerceIn(lowest, highest)
+    val most = ((state.balance - reserveUgnot(state.joinedBefore)) / tenth).toInt().coerceIn(lowest, highest)
     var picked by rememberSaveable { mutableStateOf(DefaultTenths) }
     val amount = picked.coerceIn(lowest, if (ready) most else highest)
     val stake = amount * tenth

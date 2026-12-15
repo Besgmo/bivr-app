@@ -68,6 +68,8 @@ data class StakeUiState(
     val error: StakeError? = null,
     val gateSkipped: Boolean = false,
     val result: SprintResult? = null,
+    /** The wallet has had a sprint before, so a new join needs a smaller reserve. */
+    val joinedBefore: Boolean = false,
 ) {
     val sprint: SprintInfo?
         get() = when (phase) {
@@ -267,6 +269,7 @@ class StakeViewModel @Inject constructor(
                     phase = stakePhase(address != null, balance, sprint, minStake),
                     address = address,
                     balance = balance,
+                    joinedBefore = sprint != null,
                     pools = pools,
                     refreshing = false,
                     // A good read clears a stale network error, not a refusal.

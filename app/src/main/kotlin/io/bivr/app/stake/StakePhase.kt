@@ -32,6 +32,15 @@ sealed interface StakePhase {
  */
 const val GasReserveUgnot = 1_500_000L
 
+/**
+ * For a wallet that has had a sprint before. Its first deposit and the check-in
+ * deposits are already paid; a new join still has to lock about 0.9 GNOT for a
+ * moment and gets most of it back, so a little less than a first join is enough.
+ */
+const val RejoinReserveUgnot = 1_100_000L
+
+fun reserveUgnot(joinedBefore: Boolean): Long = if (joinedBefore) RejoinReserveUgnot else GasReserveUgnot
+
 fun stakePhase(
     hasWallet: Boolean,
     balance: Long,
@@ -41,7 +50,7 @@ fun stakePhase(
     !hasWallet -> StakePhase.NoWallet
     sprint?.status == SprintStatus.Active -> StakePhase.Active(sprint)
     sprint?.waitsForClaim == true -> StakePhase.Claimable(sprint)
-    balance < minStake + GasReserveUgnot -> StakePhase.NeedsCoins
+    balance < minStake + reserveUgnot(joinedBefore = sprint != null) -> StakePhase.NeedsCoins
     else -> StakePhase.Joinable
 }
 

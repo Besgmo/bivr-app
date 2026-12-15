@@ -81,7 +81,7 @@ internal fun GetCoinsAction(state: StakeUiState, onRefresh: () -> Unit) {
     val context = LocalContext.current
     val uriHandler = LocalUriHandler.current
     val address = state.address ?: return
-    val needed = (state.pool?.minStake ?: ChainConfig.UgnotPerGnot) + GasReserveUgnot
+    val needed = (state.pool?.minStake ?: ChainConfig.UgnotPerGnot) + reserveUgnot(state.joinedBefore)
     val copied = stringResource(R.string.stake_address_copied)
 
     fun copy() {
