@@ -39,6 +39,10 @@ const val GasReserveUgnot = 1_500_000L
  */
 const val RejoinReserveUgnot = 1_100_000L
 
+/** The team's demo accounts that join the 10-minute pool within seconds of a stake: two, 0.2 GNOT each. */
+const val DemoAccounts = 2
+const val DemoAccountStake = 200_000L
+
 fun reserveUgnot(joinedBefore: Boolean): Long = if (joinedBefore) RejoinReserveUgnot else GasReserveUgnot
 
 fun stakePhase(

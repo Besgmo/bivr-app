@@ -209,7 +209,15 @@ private fun AmountStep(
                 stringResource(R.string.stake_gate_miss),
                 "−${gnot(penalty)} GNOT",
             )
-            if (pool != null) {
+            if (demo && !ChainConfig.isTestnet && (pool == null || pool.active == 0)) {
+                // Nobody is in the 10-minute pool until a learner stakes. The team's two demo accounts
+                // join within seconds of that stake (see DemoBots), so the row shows the pool as it is
+                // then: the learner plus the two accounts, with their real stakes.
+                FactRow(
+                    stringResource(R.string.stake_gate_pool),
+                    stringResource(R.string.stake_pool_value, 1 + DemoAccounts, gnot(stake + DemoAccounts * DemoAccountStake)),
+                )
+            } else if (pool != null) {
                 FactRow(
                     stringResource(R.string.stake_gate_pool),
                     stringResource(R.string.stake_pool_value, pool.active, gnot(pool.staked)),
