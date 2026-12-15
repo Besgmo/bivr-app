@@ -1,0 +1,24 @@
+# Wakes the demo participants of the 10-minute pool every five minutes (see "Demo participants" in the README).
+# The bots live on Vercel; this only calls them. GitHub may start a run a few minutes late.
+name: demo-bots
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      query:
+        description: 'Optional, for testing: ?probe=1 or ?dry=1'
+        required: false
+        default: ''
+permissions: {}
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Call the bots
+        env:
+          TOKEN: ${{ secrets.BOTS_TOKEN }}
+          QUERY: ${{ inputs.query }}
+        run: |
+          curl -fsS --max-time 150 -H "Authorization: Bearer $TOKEN" https://bivr-bots.vercel.app/api/tick$QUERY

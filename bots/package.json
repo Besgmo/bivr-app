@@ -1,0 +1,12 @@
+{
+  "name": "bivr-bots",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo participants for the Bivr 10-minute pool on gno.land. Run by the Bivr team.",
+  "dependencies": {
+    "@noble/curves": "1.4.0",
+    "@noble/hashes": "1.4.0",
+    "@scure/base": "1.1.6"
+  }
+}
