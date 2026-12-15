@@ -19,7 +19,6 @@ const cfg = () => ({
   sponsor: num('SPONSOR_AMOUNT', 300_000), // ugnot per learner that comes in
   sponsorCap: num('SPONSOR_CAP', 3_000_000), // the pool's total sponsorship, all sponsors, ugnot
   cooldown: num('COOLDOWN', 780), // seconds between two rounds
-  reserve: num('RESERVE', 700_000), // ugnot a bot needs on top of its stake: fees and the storage deposit of a join
 });
 
 const gnot = (u) => (u / 1e6).toFixed(3);
@@ -95,7 +94,16 @@ export async function run({ dry = false } = {}) {
       else {
         state = 'round';
         const balances = await Promise.all(keys.map((k) => node.balance(k.address)));
-        const ready = keys.slice(1).filter((_, i) => balances[i + 1] >= c.stake + c.reserve);
+        // The node's own dry run says whether a join, with the storage deposit it locks, would be accepted.
+        const maybe = keys.slice(1).filter((_, i) => balances[i + 1] >= c.stake + 150_000);
+        const checked = await Promise.all(maybe.map(async (k) => {
+          try {
+            const account = await node.account(k.address);
+            await node.dryRun(k, { pkgPath: REALM, func: 'Join', args: [PLAN], send: c.stake }, account);
+            return k;
+          } catch { return null; }
+        }));
+        const ready = checked.filter(Boolean);
         if (ready.length < c.bots) did.push(`${c.bots - ready.length} bot(s) short of GNOT`);
         if (ready.length === 0) {
           // No bot can join, so the bonus would only be paid for nothing: add nothing.
