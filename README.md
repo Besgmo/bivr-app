@@ -48,7 +48,8 @@ Taken on a phone against a local test chain.
 | Next check-in opens | 12 hours after the last one | 1 minute after the last one |
 | Words for one check-in | your daily goal, 3 to 12 | 3 |
 
-- **Stake** 0.1 to 5 GNOT.
+- **Stake** 0.1 to 5 GNOT. The first time an account joins, the chain also locks a storage deposit of about 1 GNOT
+  for the data it writes (measured on mainnet on 15 December), so a new wallet needs about 1.5 GNOT, not just the stake.
 - **Check in.** Finish the lesson and the app writes the words to the realm. There
   is no separate button.
 - **Miss** a window and 5% of your stake moves to the others in the same pool.

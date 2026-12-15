@@ -166,7 +166,7 @@ export class Node {
     const value = (await this.abci('.app/simulate', tx)).Value;
     if (!value) throw new Error('the node gave no simulation');
     const r = parseSimulation(unb64(value));
-    if (r.errorType !== null) throw new Error(`refused: ${(/VM panic: (.+)/.exec(r.log)?.[1] || /Data: (.+)/.exec(r.log)?.[1] || r.errorType).slice(0, 200)}`);
+    if (r.errorType !== null) throw new Error(`refused: ${(/VM panic: (.+)/.exec(r.log)?.[1] || /Data: (.+)/.exec(r.log)?.[1] || (r.log ? r.log.replace(/\s+/g, ' ').slice(0, 900) : '') || r.errorType).slice(0, 950)}`);
     return r.gasUsed;
   }
 
@@ -185,7 +185,8 @@ export class Node {
       if (!base) throw new Error('no answer from the node');
       if (base.Error) throw new Error(`${stage}: ${(/VM panic: (.+)/.exec(base.Log || '')?.[1] || base.Log || '').slice(0, 200)}`);
     }
-    return { hash: result.hash, height: Number(result.height || 0), gasUsed: Number(result.deliver_tx?.GasUsed || 0), fee };
+    const ret = result.deliver_tx?.ResponseBase?.Data ? dec.decode(unb64(result.deliver_tx.ResponseBase.Data)) : '';
+    return { hash: result.hash, height: Number(result.height || 0), gasUsed: Number(result.deliver_tx?.GasUsed || 0), fee, ret };
   }
 }
 

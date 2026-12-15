@@ -32,7 +32,8 @@ async function read(node, c) {
     const s = JSON.parse(await node.evalString(REALM, `Sprint("${k.address}")`));
     return s;
   }));
-  return { keys, pool, sprints, now: pool.now };
+  const own = JSON.parse(await node.evalString(REALM, `Sprint("${keys[0].address}")`));
+  return { keys, pool, sprints, own, now: pool.now };
 }
 
 export async function run({ dry = false } = {}) {
@@ -49,13 +50,29 @@ export async function run({ dry = false } = {}) {
     }
   };
 
-  let { keys, pool, sprints } = await read(node, c);
+  // Replays what came due in the pool. One call applies at most 15 events, so it may take a few.
+  const catchUp = async (key) => {
+    for (let n = 0; n < 6; n++) {
+      if (dry) { did.push('would sync'); return; }
+      try {
+        const r = await node.send(key, { pkgPath: REALM, func: 'Sync', args: [PLAN], send: 0 });
+        const applied = Number(/\((\d+) int\)/.exec(r.ret || '')?.[1] ?? 0);
+        did.push(`sync: ${applied} event(s), block ${r.height}, fee ${gnot(r.fee)} GNOT`);
+        if (applied < 15) return;
+      } catch (e) { did.push(`sync FAILED: ${String(e.message || e).slice(0, 160)}`); return; }
+    }
+  };
+
+  let { keys, pool, sprints, own } = await read(node, c);
 
   // 1. Take back what is over.
   const over = sprints.map((s, i) => ({ s, i })).filter(({ s }) => s && s.status !== 'Active' && !s.claimed);
-  if (over.length) {
+  const ownOver = own && own.status !== 'Active' && !own.claimed;
+  if (over.length || ownOver) {
+    await catchUp(keys[0]);
     await Promise.all(over.map(({ i }) => act(`bot ${i + 1} claims`, keys[i + 1], { func: 'Claim' })));
-    if (!dry) ({ keys, pool, sprints } = await read(node, c));
+    if (ownOver) await act('sponsor claims its own sprint', keys[0], { func: 'Claim' });
+    if (!dry) ({ keys, pool, sprints, own } = await read(node, c));
   }
 
   const botsRunning = sprints.filter((s) => s && s.status === 'Active').length;
@@ -69,8 +86,8 @@ export async function run({ dry = false } = {}) {
     else {
       // "active" can be behind: replay what came due, then count again.
       if (!dry) {
-        await act('sync', keys[0], { func: 'Sync', args: [PLAN] });
-        ({ keys, pool, sprints } = await read(node, c));
+        await catchUp(keys[0]);
+        ({ keys, pool, sprints, own } = await read(node, c));
         humans = pool.active - sprints.filter((s) => s && s.status === 'Active').length;
       }
       if (humans <= 0) state = 'nobody is running';
@@ -98,6 +115,7 @@ export async function probe() {
   const tries = [
     ['sponsor adds', keys[0], { func: 'Sponsor', args: [PLAN], send: c.sponsor }],
     ['bot 1 joins', keys[1], { func: 'Join', args: [PLAN], send: c.stake }],
+    ['sponsor (2 GNOT) would join with the same stake', keys[0], { func: 'Join', args: [PLAN], send: c.stake }],
     ['bot 1 claims (should be refused)', keys[1], { func: 'Claim', args: [], send: 0 }],
   ];
   const out = [];
@@ -106,9 +124,21 @@ export async function probe() {
       const account = await node.account(key.address);
       const gas = await node.dryRun(key, { pkgPath: REALM, args: [], send: 0, ...msg }, account);
       out.push(`${label}: accepted, gas ${gas}`);
-    } catch (e) { out.push(`${label}: ${String(e.message || e).slice(0, 200)}`); }
+    } catch (e) { out.push(`${label}: ${String(e.message || e).slice(0, 1200)}`); }
   }
   return out;
+}
+
+/** Rehearsal: the sponsor joins the pool as if it were a learner, so the next round can be watched. */
+export async function selftest() {
+  const c = cfg();
+  const node = new Node(NETWORKS[c.network]);
+  const { keys, pool, sprints, own } = await read(node, c);
+  if (pool.active > 0 || (own && own.status === 'Active') || sprints.some((s) => s && s.status === 'Active')) return ['somebody is running already; nothing done'];
+  try {
+    const r = await node.send(keys[0], { pkgPath: REALM, func: 'Join', args: [PLAN], send: 100_000 });
+    return [`sponsor joined as a learner: block ${r.height}, fee ${gnot(r.fee)} GNOT`];
+  } catch (e) { return [`FAILED: ${String(e.message || e).slice(0, 400)}`]; }
 }
 
 export async function status() {
@@ -132,6 +162,7 @@ export default async function handler(req, res) {
     if (url.searchParams.has('status')) return res.status(200).json({ ok: true, ...(await status()) });
     const token = process.env.CRON_SECRET;
     if (!token || req.headers.authorization !== `Bearer ${token}`) return res.status(401).json({ ok: false, error: 'no' });
+    if (url.searchParams.has('selftest')) return res.status(200).json({ ok: true, selftest: await selftest() });
     if (url.searchParams.has('probe')) return res.status(200).json({ ok: true, probe: await probe() });
     return res.status(200).json({ ok: true, ...(await run({ dry: url.searchParams.has('dry') })) });
   } catch (e) {
