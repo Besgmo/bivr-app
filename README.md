@@ -30,7 +30,7 @@ The app uses version 2 (`bivr/v2`). It is live on mainnet and on the Onyx testne
 | App: signing, transactions, stake logic | `./gradlew testDebugUnitTest` | pass; the local-chain test is skipped without a node |
 | The whole flow on a phone | local chain (`node scripts/localnet.mjs`) | stake, lesson check-in, missed window, send out and give up worked |
 
-No one has audited the code, and version 2 has not yet been called on a public network.
+No one has audited the code. Version 2 has been called on mainnet only by the team's own demo accounts (see "Demo participants" below), so treat it as untested by outsiders.
 
 ## Screens
 
