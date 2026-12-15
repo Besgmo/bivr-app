@@ -68,17 +68,20 @@ The 10-minute pool is hard to try alone, so the team runs a few demo participant
 | sponsor | `g160ptfmjlz9wyc3ss062vlsaq5eyw4vtmca9s02` |
 | bot 1 | `g1gehssa0y6rscmauxceadj9lm27j69u0apaw4nh` |
 | bot 2 | `g18xefkv8ajlfh0nepcwgzuczl3gf8zmv7dkgxqr` |
-| bot 3 | `g1fetmjje5kqvawkkxyfqvdxa948ryx8uxg82cnc` |
-| bot 4 | `g179y6hs96f94k37vjaah6f8dxu0zyv2vqwjspwl` |
-| bot 5 | `g1q6cmqy0lun0k6rs5sdqt3yryumrrqvhhfa82lh` |
+| bot 3, 4, 5 (kept, switched off, no funds) | `g1fetmjje5kqvawkkxyfqvdxa948ryx8uxg82cnc`, `g179y6hs96f94k37vjaah6f8dxu0zyv2vqwjspwl`, `g1q6cmqy0lun0k6rs5sdqt3yryumrrqvhhfa82lh` |
 
-- A learner starts a 10-minute sprint. At the next check (see below) the sponsor adds 0.3 GNOT to the bonus of the
-  running sprints. Only that learner is running at that moment, so the learner gets all of it. Then the five bots join
-  with 0.2 GNOT each and never check in; each missed window moves 5% of their stake to the others in the pool, the
-  usual rule.
+- A learner starts a 10-minute sprint. Right then the sponsor adds 0.3 GNOT to the bonus of the running sprints. Only
+  that learner is running at that moment, so the learner gets all of it. Then the two bots join with 0.2 GNOT each
+  and never check in; each missed window moves 5% of their stake to the others in the pool, the usual rule.
 - Limits: the sponsor adds at most 3 GNOT to the pool in total, and a round starts at most every 13 minutes.
-- A check runs every five minutes ([`demo-bots.yml`](.github/workflows/demo-bots.yml) calls the bots on Vercel), and
-  GitHub can start it late. So a round begins a few minutes after someone joins, not at once.
+- How the bots learn that someone joined: when a 10-minute sprint starts, the app sends one request to
+  `https://bivr-bots.vercel.app/api/tick?wake=1` ([`DemoBots.kt`](app/src/main/kotlin/io/bivr/app/stake/DemoBots.kt)).
+  It carries no address, id or amount, and is skipped on testnet and for the 30-day pool. The bots then join within
+  seconds. If that request fails, a check that runs every five minutes
+  ([`demo-bots.yml`](.github/workflows/demo-bots.yml) calls the bots on Vercel) does the same later; GitHub can start it
+  late.
+- Each bot needs about 1.1 GNOT in its account to join, mostly the storage deposit the realm locks, so there are two
+  of them, not five.
 - Source: [`bots/`](bots). The secret the accounts come from is kept by the team and is not in the repository.
 - Status of the bots, read only: <https://bivr-bots.vercel.app/api/tick?status=1>
 

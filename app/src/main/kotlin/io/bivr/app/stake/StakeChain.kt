@@ -44,6 +44,7 @@ class RealmStakeChain @Inject constructor(
 
     override suspend fun join(key: GnoKey, plan: StakePlan, stakeUgnot: Long) {
         synced(key, plan) { realm.join(key, plan, stakeUgnot) }
+        DemoBots.wakeAfterJoin(plan)
     }
 
     override suspend fun checkIn(key: GnoKey, plan: StakePlan, words: List<String>) {

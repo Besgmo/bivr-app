@@ -14,12 +14,12 @@ const num = (name, fallback) => (process.env[name] ? Number(process.env[name]) :
 
 const cfg = () => ({
   network: process.env.NETWORK === 'onyx' ? 'onyx' : 'mainnet',
-  bots: num('BOTS', 5),
+  bots: num('BOTS', 2),
   stake: num('BOT_STAKE', 200_000), // ugnot each
   sponsor: num('SPONSOR_AMOUNT', 300_000), // ugnot per learner that comes in
   sponsorCap: num('SPONSOR_CAP', 3_000_000), // the pool's total sponsorship, all sponsors, ugnot
   cooldown: num('COOLDOWN', 780), // seconds between two rounds
-  reserve: num('RESERVE', 120_000), // ugnot an account keeps for fees and deposits
+  reserve: num('RESERVE', 700_000), // ugnot a bot needs on top of its stake: fees and the storage deposit of a join
 });
 
 const gnot = (u) => (u / 1e6).toFixed(3);
@@ -95,12 +95,17 @@ export async function run({ dry = false } = {}) {
       else {
         state = 'round';
         const balances = await Promise.all(keys.map((k) => node.balance(k.address)));
-        if (balances[0] >= c.sponsor + c.reserve) {
-          await act(`sponsor adds ${gnot(c.sponsor)} GNOT`, keys[0], { func: 'Sponsor', args: [PLAN], send: c.sponsor });
-        } else did.push(`sponsor is short: ${gnot(balances[0])} GNOT`);
         const ready = keys.slice(1).filter((_, i) => balances[i + 1] >= c.stake + c.reserve);
         if (ready.length < c.bots) did.push(`${c.bots - ready.length} bot(s) short of GNOT`);
-        await Promise.all(ready.map((k) => act(`bot ${keys.indexOf(k)} joins with ${gnot(c.stake)} GNOT`, k, { func: 'Join', args: [PLAN], send: c.stake })));
+        if (ready.length === 0) {
+          // No bot can join, so the bonus would only be paid for nothing: add nothing.
+          state = 'bots are short of GNOT';
+        } else {
+          if (balances[0] >= c.sponsor + 120_000) {
+            await act(`sponsor adds ${gnot(c.sponsor)} GNOT`, keys[0], { func: 'Sponsor', args: [PLAN], send: c.sponsor });
+          } else did.push(`sponsor is short: ${gnot(balances[0])} GNOT`);
+          await Promise.all(ready.map((k) => act(`bot ${keys.indexOf(k)} joins with ${gnot(c.stake)} GNOT`, k, { func: 'Join', args: [PLAN], send: c.stake })));
+        }
       }
     }
   }
@@ -115,6 +120,7 @@ export async function probe() {
   const tries = [
     ['sponsor adds', keys[0], { func: 'Sponsor', args: [PLAN], send: c.sponsor }],
     ['bot 1 joins', keys[1], { func: 'Join', args: [PLAN], send: c.stake }],
+    ...(keys[2] ? [['bot 2 joins', keys[2], { func: 'Join', args: [PLAN], send: c.stake }]] : []),
     ['sponsor (2 GNOT) would join with the same stake', keys[0], { func: 'Join', args: [PLAN], send: c.stake }],
     ['bot 1 claims (should be refused)', keys[1], { func: 'Claim', args: [], send: 0 }],
   ];
@@ -154,12 +160,22 @@ export async function status() {
   };
 }
 
+let lastWake = 0; // per server instance; the checks inside run() are what really limit the spending
+
 export default async function handler(req, res) {
   res.setHeader('cache-control', 'no-store');
   try {
     if (!process.env.BOT_SEED) return res.status(500).json({ ok: false, error: 'not configured' });
     const url = new URL(req.url, 'http://x');
     if (url.searchParams.has('status')) return res.status(200).json({ ok: true, ...(await status()) });
+    if (url.searchParams.has('wake')) {
+      // The app calls this right after a learner starts a 10-minute sprint, so the bots do not wait for the
+      // timer. It needs no token and carries no data: it only makes the same check the timer makes, which
+      // spends nothing unless a learner is running, the bots are not, the cooldown is over and the cap is not hit.
+      if (Date.now() - lastWake < 15_000) return res.status(200).json({ ok: true, state: 'checked a moment ago' });
+      lastWake = Date.now();
+      return res.status(200).json({ ok: true, ...(await run()) });
+    }
     const token = process.env.CRON_SECRET;
     if (!token || req.headers.authorization !== `Bearer ${token}`) return res.status(401).json({ ok: false, error: 'no' });
     if (url.searchParams.has('selftest')) return res.status(200).json({ ok: true, selftest: await selftest() });
